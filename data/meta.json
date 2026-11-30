@@ -1,11 +1,11 @@
 {
   "asof": "2026-11-30",
-  "generated_at": "2026-11-30 15:02:55",
-  "quote_time": "2026-11-30 15:00:03",
-  "count": 5003,
+  "generated_at": "2026-11-30 15:17:01",
+  "quote_time": "2026-11-30 15:15:46",
+  "count": 4205,
   "universe_count": 5006,
   "source": "新浪实时行情 + 本地 300 日缓存（无未来函数）",
-  "stock_pool_note": "股票池严格以 data/codes.csv 为准，有效横截面为成功计算的 5003 只；同时按当日实时证券简称动态剔除 ST、*ST、S*ST 与退市整理期股票。",
+  "stock_pool_note": "股票池严格以 data/codes.csv 为准，有效横截面为成功计算的 4205 只；同时按当日实时证券简称动态剔除 ST、*ST、S*ST 与退市整理期股票。",
   "market_cap_note": "总市值主用 data/mcap.csv 快照（盘中实时市值未增强）。",
   "formula": {
     "rps": "N日收益率在当前有效股票池中的横截面百分位×100",
