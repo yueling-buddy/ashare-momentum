@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-09 09:02:59",
-  "host": "cloud",
+  "ts": "2026-12-09 09:16:16",
+  "host": "local",
   "spot_attempts": [
     {
       "src": "sina_raw",
@@ -13,5 +13,5 @@
   "stage": "written",
   "asof": "2026-12-08",
   "guard_skipped": false,
-  "n_records": 5001
+  "n_records": 4998
 }
