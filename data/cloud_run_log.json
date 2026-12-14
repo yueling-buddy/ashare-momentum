@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-14 09:51:00",
-  "host": "cloud",
+  "ts": "2026-12-14 10:01:36",
+  "host": "local",
   "spot_attempts": [
     {
       "src": "sina_raw",
