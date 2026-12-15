@@ -1,17 +1,18 @@
 {
-  "ts": "2026-12-15 10:48:30",
-  "host": "cloud",
+  "ts": "2026-12-15 11:03:51",
+  "host": "local",
   "spot_attempts": [
     {
       "src": "sina_raw",
-      "rows": 5001
+      "rows": 2203
     }
   ],
   "spot_source": "sina_raw",
-  "spot_rows": 5001,
+  "spot_rows": 2203,
   "mode": "intraday",
-  "stage": "written",
-  "asof": "2026-12-15",
-  "guard_skipped": false,
-  "n_records": 4998
+  "stage": "guard_skip",
+  "asof": "2026-12-14",
+  "published_asof": "2026-12-15",
+  "guard_skipped": true,
+  "note": "实时行情缺失，跳过写盘以防回退"
 }
