@@ -1,14 +1,14 @@
 {
-  "ts": "2026-12-17 01:57:41",
-  "host": "cloud",
+  "ts": "2026-12-17 09:01:30",
+  "host": "local",
   "spot_attempts": [
     {
       "src": "sina_raw",
-      "rows": 5000
+      "rows": 794
     }
   ],
   "spot_source": "sina_raw",
-  "spot_rows": 5000,
+  "spot_rows": 794,
   "mode": "intraday",
   "stage": "written",
   "asof": "2026-12-16",
