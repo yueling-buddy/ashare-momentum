@@ -1,17 +1,17 @@
 {
-  "ts": "2026-12-24 15:32:37",
-  "host": "cloud",
+  "ts": "2026-12-24 15:36:29",
+  "host": "local",
   "spot_attempts": [
     {
       "src": "sina_raw",
-      "rows": 4997
+      "rows": 4597
     }
   ],
   "spot_source": "sina_raw",
-  "spot_rows": 4997,
+  "spot_rows": 4597,
   "mode": "intraday",
   "stage": "written",
   "asof": "2026-12-24",
   "guard_skipped": false,
-  "n_records": 4995
+  "n_records": 4595
 }
