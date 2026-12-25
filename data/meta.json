@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-24",
-  "generated_at": "2026-12-25 09:30:57",
+  "generated_at": "2026-12-25 09:31:44",
   "quote_time": "2026-12-25 09:17:33",
   "count": 4995,
   "universe_count": 5001,
@@ -12,6 +12,6 @@
     "composite_rps": "0.3×RPS50 + 0.3×RPS120 + 0.4×RPS250",
     "fip": "sign(N日收益) × (下跌日数−上涨日数) / N"
   },
-  "auction_quote_time": "2026-12-25 09:30:59",
-  "auction_capture_at": "2026-12-25 09:30:57"
+  "auction_quote_time": "2026-12-25 09:31:56",
+  "auction_capture_at": "2026-12-25 09:31:44"
 }
