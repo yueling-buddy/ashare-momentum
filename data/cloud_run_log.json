@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-30 09:30:48",
+  "ts": "2026-12-30 09:31:31",
   "host": "local",
   "spot_attempts": [
     {
@@ -9,9 +9,9 @@
   ],
   "spot_source": "sina_raw",
   "spot_rows": 4995,
-  "mode": "auction",
+  "mode": "intraday",
   "stage": "written",
-  "n_records": 4995,
-  "n_auction": 4992,
-  "n_pct_overwrite": 4992
+  "asof": "2026-12-30",
+  "guard_skipped": false,
+  "n_records": 4993
 }
