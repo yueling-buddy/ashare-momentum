@@ -1,14 +1,18 @@
 {
-  "ts": "2026-12-30 16:40:58",
+  "ts": "2026-12-30 16:49:42",
   "host": "cloud",
   "spot_attempts": [
     {
       "src": "sina_raw",
-      "rows": 4997
+      "rows": 0
+    },
+    {
+      "src": "akshare",
+      "rows": 0
     }
   ],
-  "spot_source": "sina_raw",
-  "spot_rows": 4997,
+  "spot_source": null,
+  "spot_rows": 0,
   "mode": "intraday",
   "stage": "written",
   "asof": "2026-12-30",
