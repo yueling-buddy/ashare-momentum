@@ -1,17 +1,17 @@
 {
-  "ts": "2026-12-30 09:18:01",
-  "host": "cloud",
+  "ts": "2026-12-30 09:30:48",
+  "host": "local",
   "spot_attempts": [
     {
       "src": "sina_raw",
-      "rows": 3
+      "rows": 4995
     }
   ],
   "spot_source": "sina_raw",
-  "spot_rows": 3,
-  "mode": "intraday",
+  "spot_rows": 4995,
+  "mode": "auction",
   "stage": "written",
-  "asof": "2026-12-29",
-  "guard_skipped": false,
-  "n_records": 4995
+  "n_records": 4995,
+  "n_auction": 4992,
+  "n_pct_overwrite": 4992
 }
